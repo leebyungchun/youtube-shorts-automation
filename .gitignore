@@ -1,0 +1,19 @@
+# 환경변수 - 절대 커밋 금지
+.env
+
+# 가상환경
+venv/
+
+# Python 캐시
+__pycache__/
+*.pyc
+
+# VS Code 설정
+.vscode/
+
+# 영상/오디오 작업 결과물 (용량 큼)
+output/
+temp/
+*.mp4
+*.wav
+*.mp3
